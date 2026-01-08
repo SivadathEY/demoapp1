@@ -1,0 +1,38 @@
+
+<h2>Welcome, {{ userName }}!</h2>
+<p>You are {{ currentAge }} years old.</p>
+
+<hr />
+
+<img [src]="profileImageUrl" alt="Profile" width="160" height="160" />
+<div style="margin-top:8px;">
+  <button [disabled]="isAttentive">Click Me</button>
+  <small>Button is {{ isAttentive ? 'disabled' : 'enabled' }}</small>
+</div>
+
+<hr />
+
+<label>
+  Type a message:
+  <input type="text" [(ngModel)]="liveMessage" placeholder="Start typing..." />
+</label>
+<p>Live message: <strong>{{ liveMessage }}</strong></p>
+
+<hr />
+
+<form>
+  <label>
+    Name:
+    <input type="text" [(ngModel)]="formName" name="formName" />
+  </label>
+  <br />
+  <label>
+    Email:
+    <input type="email" [(ngModel)]="formEmail" name="formEmail" />
+  </label>
+</form>
+
+<div style="margin-top: 8px;">
+  <p><strong>Entered Name:</strong> {{ formName }}</p>
+  <p><strong>Entered Email:</strong> {{ formEmail }}</p>
+</div>
